@@ -7,7 +7,6 @@
     <type fullname="PussyIsland.BPFrameAnimationController" preserve="all" />
     <type fullname="PussyIsland.Characters.CharacterContentConfig" preserve="all" />
     <type fullname="PussyIsland.Characters.CharactersConfig" preserve="all" />
-    <type fullname="PussyIsland.Characters.CharacterVisualsConfig" preserve="all" />
     <type fullname="PussyIsland.CommonTools.ScaleHighlight" preserve="all" />
     <type fullname="PussyIsland.EventsContent.BattlePassContent" preserve="all" />
     <type fullname="PussyIsland.EventsContent.ClickerContent" preserve="all" />
@@ -67,8 +66,6 @@
   </assembly>
   <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
-    <type fullname="UnityEngine.AddressableAssets.AssetReferenceT`1" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.AddressableAssets.AssetReferenceGameObject" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.AddressableAssets.AssetReference" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.AddressableAssets.AssetReferenceSprite" preserve="nothing" serialized="true" />
   </assembly>
