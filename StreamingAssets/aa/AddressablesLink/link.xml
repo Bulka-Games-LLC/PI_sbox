@@ -18,6 +18,7 @@
     <type fullname="PussyIsland.Game.InitIntro.TransitionsHandler" preserve="all" />
     <type fullname="PussyIsland.Game.Localization.LocalizationTextMeshPro" preserve="all" />
     <type fullname="PussyIsland.Items.ItemsSpritesConfig" preserve="all" />
+    <type fullname="PussyIsland.Popups.ChainOfferArtConfig" preserve="all" />
     <type fullname="PussyIsland.Popups.ChainOfferSpritesConfig" preserve="all" />
     <type fullname="PussyIsland.Popups.DoubleOfferSpritesConfig" preserve="all" />
     <type fullname="PussyIsland.Popups.OfferArtConfig" preserve="all" />
